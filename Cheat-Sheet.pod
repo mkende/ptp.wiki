@@ -44,42 +44,74 @@ Pipeline commands are applied, in order, to all the input files.
 
 =over 8
 
-=item B<--g> I<regex> (B<--grep>), B<-s> I<regex> I<string> (B<--substitute>)
+=item
 
-=item B<--p> I<code> (B<-perl>): read and write C<$_> to modify the file
+B<--g> I<regex> (B<--grep>), B<-s> I<regex> I<string> (B<--substitute>)
 
-=item B<-n> I<code>: read from C<$_>, write the return values
+=item
 
-=item B<-f> I<code> (B<--filter>): return I<true> to keep the line
+B<--p> I<code> (B<-perl>): read and write C<$_> to modify the file
 
-=item B<-e> I<code> (B<--execute>): execute once per input file
+=item
 
-=item B<-l> I<path> (B<--load>): execute the given file, once per input file
+B<-n> I<code>: read from C<$_>, write the return values
 
-=item B<-M> I<module>: load the given module
+=item
 
-=item B<--sort>, B<--ns> (B<--numeric-sort>), B<--ls>, (B<--locale-sort>),
+B<-f> I<code> (B<--filter>): return I<true> to keep the line
+
+=item
+
+B<-e> I<code> (B<--execute>): execute once per input file
+
+=item
+
+B<-l> I<path> (B<--load>): execute the given file, once per input file
+
+=item
+
+B<-M> I<module>: load the given module
+
+=item
+
+B<--sort>, B<--ns> (B<--numeric-sort>), B<--ls>, (B<--locale-sort>),
 B<--cs> I<code> (B<--custom-sort>)
 
-=item B<-u> (B<--unique>), B<--gu> (B<--global-unique>)
+=item
 
-=item B<--head> [I<n>], B<--tail> [I<n>], B<--reverse> (B<--tac>), B<--shuffle>
+B<-u> (B<--unique>), B<--gu> (B<--global-unique>)
 
-=item B<--eat>: discard the content of the file
+=item
 
-=item B<--ml> I<code> (B<--mark-line>): set the marker for the line with the
+B<--head> [I<n>], B<--tail> [I<n>], B<--reverse> (B<--tac>), B<--shuffle>
+
+=item
+
+B<--eat>: discard the content of the file
+
+=item
+
+B<--ml> I<code> (B<--mark-line>): set the marker for the line with the
 return value
 
-=item B<--clear-markers>, B<--set-all-markers>
+=item
 
-=item B<--delete-marked>, B<--delete-before>, B<--delete-after>,
+B<--clear-markers>, B<--set-all-markers>
+
+=item
+
+B<--delete-marked>, B<--delete-before>, B<--delete-after>,
 B<--delete-at-offset> I<offset>
 
-=item B<--insert-before> I<string>, B<--insert-after> I<string>,
+=item
+
+B<--insert-before> I<string>, B<--insert-after> I<string>,
 B<--insert-at-offset> I<offset> I<string>: insert interpolated text next to marked
 lines (offset I<0> is just after)
 
-=item B<--cut> I<N>,I<N>,...: select fields according to B<-F> and concatenate
+=item
+
+B<--cut> I<N>,I<N>,...: select fields according to B<-F> and concatenate
 them with B<-P>
 
 =item B<--paste> I<file>: paste with B<-P> line by line with the current content
