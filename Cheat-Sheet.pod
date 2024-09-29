@@ -24,11 +24,17 @@ order in which they are given.
 
 =over 8
 
-=item C<F<filename>> (anywhere in the command line, not starting with a C<->)
+=item
 
-=item C<-> (reads from stdin)
+C<F<filename>> (anywhere in the command line, not starting with a C<->)
 
-=item C<-- F<filename> ...> (for any filename)
+=item
+
+C<-> (reads from stdin)
+
+=item
+
+C<-- F<filename> ...> (for any filename)
 
 =back
 
